@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Account</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>Basic HTML</h1>
+
+    <div class="form-container">
+
+        <h2>Create Account</h2>
+
+        <form>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>First name *</label>
+                    <input type="text" placeholder="enter your first name">
+                </div>
+
+                <div class="form-group">
+                    <label>Last name</label>
+                    <input type="text" placeholder="enter your last name">
+                </div>
+
+                <div class="form-group full">
+                    <label>Email*</label>
+                    <input type="email" placeholder="enter your email">
+                </div>
+
+                <div class="form-group">
+                    <label>Password *</label>
+                    <input type="password" placeholder="enter your password">
+                </div>
+
+                <div class="form-group">
+                    <label>Confirm Password *</label>
+                    <input type="password" placeholder="enter your password again">
+                </div>
+
+                <div class="form-group">
+                    <label>Gender:</label>
+                    <div class="choice-row">
+                        <label><input type="radio" name="gender"> Male</label>
+                        <label><input type="radio" name="gender"> Female</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Hobbies</label>
+                    <div class="choice-row">
+                        <label><input type="checkbox"> Music</label>
+                        <label><input type="checkbox"> Sports</label>
+                        <label><input type="checkbox"> Travel</label>
+                        <label><input type="checkbox"> Movies</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Source of Income</label>
+                    <select>
+                        <option>Employed</option>
+                        <option>Self-employed</option>
+                        <option>Unemployed</option>
+                        <option>Student</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Income</label>
+                    <div class="income-row">
+                        <input type="range" min="0" max="100000" value="20000">
+                        <span>20K</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Upload Profile Picture</label>
+                    <input type="file">
+                </div>
+
+                <div class="form-group">
+                    <label>Age</label>
+                    <input type="number" value="18">
+                </div>
+
+                <div class="form-group full">
+                    <label>Bio</label>
+                    <textarea rows="4"></textarea>
+                </div>
+
+            </div>
+
+            <div class="button-container">
+                <button type="submit">Create</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
